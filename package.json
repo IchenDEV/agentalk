@@ -1,0 +1,32 @@
+{
+  "name": "agentalk",
+  "version": "0.1.0",
+  "description": "A2A Protocol CLI client — discover and interact with A2A agents",
+  "type": "module",
+  "bin": {
+    "agentalk": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "!dist/test"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/cli.js",
+    "test": "node --test dist/test/**/*.test.js",
+    "prepublishOnly": "pnpm run build"
+  },
+  "packageManager": "pnpm@10.32.1",
+  "keywords": ["a2a", "agent", "cli", "agent-to-agent", "agentalk"],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "eventsource-parser": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

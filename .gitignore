@@ -1,0 +1,31 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+dist/
+
+# env & secrets
+.env
+.env.*
+
+# editor & IDE
+.vscode/
+.idea/
+.cursor/
+*.swp
+*.swo
+*~
+
+# os
+.DS_Store
+Thumbs.db
+
+# debug & logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# lock files (npm — project uses pnpm)
+package-lock.json
+yarn.lock
